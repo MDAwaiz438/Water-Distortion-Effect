@@ -3,7 +3,7 @@
 A visually stunning WebGL water distortion effect built with HTML, CSS, and JavaScript. This project features a neon-lit digital art scene with an interactive liquid ripple overlay, perfect for highly experiential landing pages and creative portfolios.
 
 ## Credits
-Built and maintained by **[awaiz.dev](https://awaiz.dev)**. 
+Built and maintained by **[@awaiz.dev](https://instagram.com/awaiz.dev)** on Instagram. 
 
 ## Features
 - **Custom Shaders:** WebGL Fragment & Vertex Shaders for real-time liquid distortion.
